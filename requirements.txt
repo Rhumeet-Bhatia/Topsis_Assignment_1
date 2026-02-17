@@ -1,0 +1,11 @@
+pandas
+numpy
+openpyxl
+Flask
+Flask-Mail
+Topsis-Rhumeet-102317171
+python-dotenv
+gunicorn
+setuptools
+wheel
+twine

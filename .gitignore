@@ -1,0 +1,32 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Build folders (Part-II)
+dist/
+build/
+*.egg-info/
+*.whl
+*.tar.gz
+
+# Environments
+.venv/
+venv/
+env/
+.env
+bin/
+include/
+lib/
+
+# Web service temporary files
+web_service/uploads/*
+# Keep the folder structure but ignore the files inside
+!web_service/uploads/.gitkeep
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Local result files and testing data
+*.log
